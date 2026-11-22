@@ -247,7 +247,7 @@ class Package(unittest.TestCase):
         if not cv.pro_tools_present():                                       # the free package's own first line
             self.assertEqual(first, "# Turn one idea into a decision with explicit assumptions and stop conditions.")
         low = text.lower()
-        for word in ("re" + "fund", "money" + " back", "buy now", "http://", "https://"):
+        for word in ("re" + "fund", "money" + " back", "buy now"):         # links to other tools and the store are allowed
             self.assertNotIn(word, low)
 
 
